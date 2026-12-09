@@ -1,7 +1,7 @@
-# Hiding in Plain Sight
+# Hiding in Plain Sight · Deep Steganography
 
-> **Retired.** This deep-learning notebook is preserved as a historical experiment.
+**Status** · Archived notebook experiment.
 
-A historical notebook exploring image steganography with deep learning. The notebook is the main project artifact.
+This project explored image steganography with deep learning. The [original Jupyter notebook](Hiding_In_Plain_Sight_Deep_Steganography.ipynb) is the main artifact. Read it in GitHub to inspect the implementation, or use the notebook’s original Colab link.
 
-Open the [notebook on GitHub](Hiding_In_Plain_Sight_Deep_Steganography.ipynb) to inspect the implementation. Its first cell also links to Google Colab. Compatibility with the current Colab environment has not been verified.
+The historical environment and Colab execution were not reproduced during the archive review.
